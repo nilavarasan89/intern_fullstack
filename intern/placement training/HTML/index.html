@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <title>Programming Languages</title>
 </head>
@@ -26,11 +27,41 @@
 
     <h2 id="result"></h2>
 
-    <script>
+    <scritpt>
         function show(message) {
-            document.getElementById("result").innerHTML = message;
+        document.getElementById("result").innerHTML = message;
         }
-    </script>
+
+        let emp = {
+            emp_id: 101,
+            emp_name: "priya",
+            salary: 40000,
+            company: {
+                c1: "google",
+                c2: "Accenture"
+            }
+        }
+
+        let copied_data = emp;
+
+        let copied_data = JSON.parse(JSON.s
+        tringify(emp));
+        copied_data.company.c1 = "Google"
+
+        console.log("Original_data",emp);
+        console.log("Copied_data",copied_data);
+
+        
+        //object to string
+        let stringify_data = JSON.stringify(emp);
+        console.log(stringify_data);
+
+        //string to object
+        let parsed_data = JSON.parse(stringify_data);
+        console.log(parsed_data);
+
+    </scritpt>
 
 </body>
+
 </html>
